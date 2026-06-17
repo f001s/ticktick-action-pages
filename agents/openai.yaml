@@ -1,0 +1,4 @@
+interface:
+  display_name: "TickTick Action Pages"
+  short_description: "Build TickTick action pages with links and checklist steps"
+  default_prompt: "Use $ticktick-action-pages to turn TickTick notes into linked action pages and checklist-based weekly plans."
